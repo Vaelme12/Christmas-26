@@ -17,24 +17,13 @@
 
 ---
 
-## 🖥️ Preview
+## 🖥️ Preview (Windows 11)
 
-```text
-          .        *         +              .            *
-                         #   #
-        .               * ### *         .          *
-                       /o..*..o\
-                      /..*...o..\                 *
-            *        /o....*....o\
-                    /..o...*...o..\        .
-                   /o....*...o....o\
-                  /..*..o.....o..*..\
-                 [01] [04] [07] [12]
-               ..::[15]::[19]::[24]::..
-────────────────────────────────────────────────────────────
-Adventkalender 03.12.2026 | Klick auf Paeckchen 01-24
-Rotation 142.50 deg   Geoeffnet: 3/24   [H] ASCII  [+/-] Zoom
-```
+> *Live preview running on **Windows 11 (Windows Terminal)** — press **`H`** at any time to switch between standard ASCII and HD Subpixel mode.*
+
+| 🎄 Standard ASCII Mode *(Default)* | ✨ HD Subpixel Mode *(Press `H`)* |
+| :---: | :---: |
+| ![ASCII Mode Preview](preview-ascii.png) | ![HD Mode Preview](preview-hd.png) |
 
 ---
 
