@@ -2,111 +2,112 @@
 
 # 🎄 3D Terminal Advent Calendar 2026
 
-**Real-time 3D Christmas tree & interactive 24-day advent calendar rendered directly in your terminal.**
+**Interactive 3D Christmas tree & 24-day advent calendar rendered live in your terminal.**
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](#install-python)
-[![Windows 11](https://img.shields.io/badge/Windows_11-TrueColor_&_Braille-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](#platform-specific-commands)
-[![Windows 10](https://img.shields.io/badge/Windows_10-Legacy_VT_Support-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#platform-specific-commands)
-[![macOS](https://img.shields.io/badge/macOS-256--Color_ANSI-000000?style=for-the-badge&logo=apple&logoColor=white)](#platform-specific-commands)
+[![Run Now](https://img.shields.io/badge/▶_RUN_NOW-Copy_&_Paste-2ea44f?style=for-the-badge)](#run-immediately)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B_Required-3776AB?style=for-the-badge&logo=python&logoColor=white)](#install-python)
+[![Platform](https://img.shields.io/badge/Win_11_%7C_Win_10_%7C_macOS-Supported-lightgrey?style=for-the-badge)](#run-immediately)
 
 </div>
 
 > [!IMPORTANT]
-> **🐍 Python 3 is required** to run the calendar (`numpy` is installed automatically on first launch).
-> Don't have Python installed yet? **[👉 Click here to jump to the installation commands at the bottom](#install-python)**.
+> **Python 3 is required** to run the calendar (`numpy` installs automatically on first launch).
+> Don't have Python installed yet? **[Click here to jump to the installation commands at the bottom](#install-python)**.
 
 ---
 
-## 🖥️ Preview (Windows 11)
+## Preview (Windows 11)
 
-> *Live preview running on **Windows 11 (Windows Terminal)** — press **`H`** at any time to switch between standard ASCII and HD Subpixel mode.*
+<div align="center">
 
-| 🎄 Standard ASCII Mode *(Default)* | ✨ HD Subpixel Mode *(Press `H`)* |
+*Running on **Windows 11 (Windows Terminal)** — press **`H`** anytime to toggle between **ASCII** and **HD Subpixel** mode.*
+
+| Standard ASCII Mode *(Default)* | HD Subpixel Mode *(Press `H`)* |
 | :---: | :---: |
 | ![ASCII Mode Preview](preview-ascii.png) | ![HD Mode Preview](preview-hd.png) |
 
+</div>
+
 ---
 
-## 🚀 Quick Start
+## Run Immediately
 
-### ⚡ Universal One-Liner (Auto-Detects OS)
-Automatically detects **Windows 11**, **Windows 10**, or **macOS** and launches the matching build:
+Copy the command for your system, paste it into your terminal, and press **Enter**:
 
+### Universal Command *(Auto-Detects Windows 11, Windows 10 & macOS)*
 ```bash
 (python -c "import urllib.request;exec(urllib.request.urlopen('[https://raw.githubusercontent.com/Vaelme12/Christmas-26/main/run.py').read](https://raw.githubusercontent.com/Vaelme12/Christmas-26/main/run.py').read)())"||python3 -c "import urllib.request;exec(urllib.request.urlopen('[https://raw.githubusercontent.com/Vaelme12/Christmas-26/main/run.py').read](https://raw.githubusercontent.com/Vaelme12/Christmas-26/main/run.py').read)())")
 ```
 
-### 🎯 Platform-Specific Commands
+### Windows 11 *(CMD / Windows Terminal)*
+```cmd
+curl -fL is.gd/advent26_win11 -o %temp%\a.py&&python %temp%\a.py
+```
 
-| Operating System | Terminal | Command |
-| :--- | :--- | :--- |
-| **🪟 Windows 11** | CMD / Windows Terminal | `curl -fL is.gd/advent26_win11 -o %temp%\a.py&&python %temp%\a.py` |
-| **🪟 Windows 10** | Command Prompt (`cmd.exe`) | `curl -fL is.gd/advent26_win10 -o %temp%\a.py&&(py %temp%\a.py\|\|python %temp%\a.py)` |
-| **🍎 macOS** | Terminal.app / iTerm2 | `curl -fL is.gd/advent26_mac -o /tmp/a.py&&python3 /tmp/a.py` |
+### Windows 10 *(Command Prompt)*
+```cmd
+curl -fL is.gd/advent26_win10 -o %temp%\a.py&&(py %temp%\a.py||python %temp%\a.py)
+```
 
----
-
-## ✨ Features
-
-* **🌲 Real-Time 3D Engine:** Vector-based 3D rendering at 30 FPS with bottom-to-top build animation, dynamic directional lighting, specular ornaments, and 3D snowfall.
-* **🎁 24 Interactive Gift Boxes:** Click directly on any numbered gift (`01`–`24`) arranged beneath the tree branches to open daily ASCII surprises.
-* **📅 Real-Time Date Lock:** Doors unlock strictly on their corresponding December date (`Dec 1` – `Dec 24`). Future boxes stay locked until their day arrives.
-* **🔍 Dual Render Modes:** Switch live between classic shaded **ASCII** characters and high-density **HD Subpixel** mode (`H`).
-* **💾 Local Progress Persistence:** Opened doors are saved automatically so progress carries over between sessions.
+### macOS *(Terminal)*
+```bash
+curl -fL is.gd/advent26_mac -o /tmp/a.py&&python3 /tmp/a.py
+```
 
 ---
 
-## 🎮 Controls
+## Controls
 
 | Input | Action |
 | :--- | :--- |
-| **🖱️ Left Click** on `01`–`24` | Open a gift box |
-| **`01` – `24`** *(Keyboard)* | Open a gift box by typing its 2-digit number |
-| **`Esc`** / **`Enter`** / **Click** | Close an open gift popup |
-| **`H`** | Toggle between **ASCII** and **HD** render mode |
-| **`Space`** | Pause or resume 3D rotation |
-| **`+`** / **`-`** | Zoom camera in or out |
-| **`Q`** or **`Ctrl + C`** | Quit cleanly and restore terminal cursor |
+| **Left Click** on `01`–`24` | Open a gift box *(or type the 2-digit number)* |
+| **`Esc`** / **`Enter`** / **Click** | Close gift popup |
+| **`H`** | Switch between **ASCII** and **HD** render mode |
+| **`Space`** | Pause / resume rotation |
+| **`+`** / **`-`** | Zoom camera in / out |
+| **`Q`** or **`Ctrl + C`** | Quit |
 
 ---
 
-## 🏗️ Repository Architecture
+## Highlights
 
-Each platform uses a dedicated build to avoid terminal escape-sequence conflicts and font rendering issues:
+* **Real-Time 3D Engine:** 30 FPS vector rendering with bottom-to-top build animation, dynamic lighting, ornaments, and snowfall.
+* **24 Date-Locked Gifts:** Click any numbered box (`01`–`24`) under the tree — each unlocks on its matching December day.
+* **Auto-Save:** Opened doors are stored locally in `~/.advent_2026_opened.json`.
+* **Tip:** Zoom out your terminal font (`Ctrl` + `-` or `Cmd` + `-`) for sharper detail.
 
-| File | Target Platform | Technical Implementation |
+<details>
+<summary><b>Under the Hood (Repository Files)</b></summary>
+<br>
+
+| File | Target | Details |
 | :--- | :--- | :--- |
-| `run.py` | **All Platforms** | Lightweight bootstrapper that detects the OS/Windows build number and executes the right script. |
-| `win11.py` | **Windows 11** | 24-bit TrueColor RGB, `2×4` Unicode Braille HD mode, SGR mouse hover + click tracking. |
-| `win10.py` | **Windows 10** | Explicit `STD_OUTPUT_HANDLE` Virtual Terminal activation, `Consolas`-safe `▀` half-block HD mode, anti-freeze input polling. |
-| `mac.py` | **macOS** | RGB-to-256-color ANSI quantization for native `Terminal.app` compatibility, trackpad-safe click tracking, PEP 668 `pip` fallback. |
+| `run.py` | All OS | Detects OS & Windows build number and launches the right script. |
+| `win11.py` | Windows 11 | 24-bit TrueColor RGB, `2×4` Unicode Braille HD mode, hover + click tracking. |
+| `win10.py` | Windows 10 | Explicit VT console activation, `Consolas`-safe `▀` half-block HD mode. |
+| `mac.py` | macOS | 256-color ANSI mapping for native `Terminal.app`, trackpad-safe click input. |
 
----
-
-## 💡 Tips & Storage
-
-* **Higher Resolution:** Zoom out your terminal font (`Ctrl` + `-` on Windows or `Cmd` + `-` on macOS) — the viewport dynamically recalculates to fill the window without scrolling.
-* **Save File Location:** Opened doors are stored in `~/.advent_2026_opened.json`. Delete this file to reset your calendar progress.
+</details>
 
 ---
 
 <a id="install-python"></a>
-## 🐍 Installing Python
+## Install Python
 
-If `python` or `python3` is not installed yet, run the command for your operating system below, **restart your terminal**, and then run the Quick Start command:
+If Python isn't installed yet, run the command for your OS, **restart your terminal**, and then use one of the launch commands above:
 
-### 🪟 Windows 11 (CMD)
+### Windows 11 *(CMD)*
 ```cmd
 winget install -e --id Python.Python.3.12
 ```
 
-### 🪟 Windows 10 (CMD)
+### Windows 10 *(CMD)*
 ```cmd
 curl -fL [https://www.python.org/ftp/python/3.12.8/python-3.12.8-amd64.exe](https://www.python.org/ftp/python/3.12.8/python-3.12.8-amd64.exe) -o %temp%\py.exe&&%temp%\py.exe /quiet PrependPath=1
 ```
 
-### 🍎 macOS (Terminal)
+### macOS *(Terminal)*
 ```bash
 xcode-select --install
 ```
-*(Or via Homebrew if installed: `brew install python`)*
+*(Or with Homebrew: `brew install python`)*
